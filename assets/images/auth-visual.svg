@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none" role="img" aria-hidden="true">
+  <!-- Connection Manager sign-in illustration: people linked in a network, with a
+       calendar card and call / reminder cards. Drawn in white so it can sit, faded,
+       on the coloured panel. Original artwork for this project. -->
+  <defs>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0.16"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#fff" fill-opacity="0.18"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#dots)"/>
+  <circle cx="560" cy="300" r="300" fill="url(#glow)" opacity="0.5"/>
+  <circle cx="140" cy="860" r="240" fill="url(#glow)" opacity="0.35"/>
+
+  <!-- orbit rings -->
+  <g stroke="#fff" stroke-opacity="0.22" stroke-width="1.5">
+    <circle cx="520" cy="330" r="150"/>
+    <circle cx="520" cy="330" r="235" stroke-dasharray="4 10"/>
+  </g>
+
+  <!-- connections -->
+  <g stroke="#fff" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round">
+    <path d="M520 330 C 470 250, 400 220, 360 190"/>
+    <path d="M520 330 C 600 260, 650 230, 690 205"/>
+    <path d="M520 330 C 610 380, 660 440, 700 470"/>
+    <path d="M520 330 C 450 400, 400 450, 350 470"/>
+    <path d="M520 330 C 520 420, 540 500, 560 560"/>
+    <path d="M360 190 C 300 260, 300 400, 350 470" stroke-opacity="0.22"/>
+    <path d="M690 205 C 740 300, 740 390, 700 470" stroke-opacity="0.22"/>
+  </g>
+
+  <!-- people (avatars) -->
+  <g>
+    <circle cx="520" cy="330" r="54" fill="#fff" fill-opacity="0.32" stroke="#fff" stroke-opacity="0.7" stroke-width="2"/>
+    <circle cx="520" cy="314" r="16" fill="#fff" fill-opacity="0.85"/>
+    <path d="M490 358 a30 26 0 0 1 60 0" fill="#fff" fill-opacity="0.85"/>
+  </g>
+  <g fill="#fff">
+    <g fill-opacity="0.75"><circle cx="360" cy="190" r="26" fill-opacity="0.3"/><circle cx="360" cy="183" r="8"/><path d="M346 204 a14 12 0 0 1 28 0"/></g>
+    <g fill-opacity="0.75"><circle cx="690" cy="205" r="22" fill-opacity="0.3"/><circle cx="690" cy="199" r="7"/><path d="M678 217 a12 10 0 0 1 24 0"/></g>
+    <g fill-opacity="0.75"><circle cx="700" cy="470" r="28" fill-opacity="0.3"/><circle cx="700" cy="462" r="9"/><path d="M684 486 a16 13 0 0 1 32 0"/></g>
+    <g fill-opacity="0.75"><circle cx="350" cy="470" r="24" fill-opacity="0.3"/><circle cx="350" cy="463" r="8"/><path d="M337 483 a13 11 0 0 1 26 0"/></g>
+    <g fill-opacity="0.75"><circle cx="560" cy="560" r="20" fill-opacity="0.3"/><circle cx="560" cy="554" r="6.5"/><path d="M549 571 a11 9 0 0 1 22 0"/></g>
+  </g>
+
+  <!-- calendar card -->
+  <g transform="translate(96 300) rotate(-6)">
+    <rect width="210" height="190" rx="22" fill="url(#card)" stroke="#fff" stroke-opacity="0.5" stroke-width="1.5"/>
+    <rect width="210" height="46" rx="22" fill="#fff" fill-opacity="0.28"/>
+    <rect y="24" width="210" height="22" fill="#fff" fill-opacity="0.28"/>
+    <rect x="22" y="16" width="70" height="12" rx="6" fill="#fff" fill-opacity="0.8"/>
+    <g fill="#fff" fill-opacity="0.5">
+      <rect x="22" y="66" width="22" height="18" rx="5"/><rect x="56" y="66" width="22" height="18" rx="5"/><rect x="90" y="66" width="22" height="18" rx="5"/><rect x="124" y="66" width="22" height="18" rx="5"/><rect x="158" y="66" width="22" height="18" rx="5"/>
+      <rect x="22" y="96" width="22" height="18" rx="5"/><rect x="56" y="96" width="22" height="18" rx="5"/><rect x="124" y="96" width="22" height="18" rx="5"/><rect x="158" y="96" width="22" height="18" rx="5"/>
+      <rect x="22" y="126" width="22" height="18" rx="5"/><rect x="56" y="126" width="22" height="18" rx="5"/><rect x="90" y="126" width="22" height="18" rx="5"/><rect x="158" y="126" width="22" height="18" rx="5"/>
+      <rect x="22" y="156" width="22" height="18" rx="5"/><rect x="56" y="156" width="22" height="18" rx="5"/>
+    </g>
+    <rect x="90" y="96" width="22" height="18" rx="5" fill="#fff" fill-opacity="0.95"/>
+    <rect x="124" y="126" width="22" height="18" rx="5" fill="#fde68a" fill-opacity="0.9"/>
+  </g>
+
+  <!-- "call due" card (top: the lower part of the panel holds the text) -->
+  <g transform="translate(430 34) rotate(4)">
+    <rect width="250" height="84" rx="20" fill="url(#card)" stroke="#fff" stroke-opacity="0.5" stroke-width="1.5"/>
+    <circle cx="44" cy="42" r="22" fill="#86efac" fill-opacity="0.85"/>
+    <path d="M36 34c2 8 6 12 14 15l3-3c1-1 2-1 3 0l4 3c1 1 1 2 0 3l-2 2c-10 0-20-10-22-20l2-2c1-1 2-1 3 0l3 4c1 1 1 2 0 3z" fill="#fff"/>
+    <rect x="80" y="26" width="120" height="12" rx="6" fill="#fff" fill-opacity="0.85"/>
+    <rect x="80" y="48" width="84" height="10" rx="5" fill="#fff" fill-opacity="0.5"/>
+  </g>
+
+  <!-- reminder card -->
+  <g transform="translate(104 128) rotate(-3)">
+    <rect width="200" height="74" rx="18" fill="url(#card)" stroke="#fff" stroke-opacity="0.45" stroke-width="1.5"/>
+    <circle cx="38" cy="37" r="18" fill="#fcd34d" fill-opacity="0.85"/>
+    <path d="M31 41h14l-2-3v-5a5 5 0 0 0-10 0v5zM36 44h4" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="68" y="24" width="96" height="11" rx="5.5" fill="#fff" fill-opacity="0.8"/>
+    <rect x="68" y="43" width="64" height="9" rx="4.5" fill="#fff" fill-opacity="0.45"/>
+  </g>
+</svg>
